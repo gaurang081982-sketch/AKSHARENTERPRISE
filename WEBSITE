@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akshar Enterprise - Premium IT Services</title>
+<link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+</head>
+<body class="bg-gray-50">
+    <custom-navbar></custom-navbar>
+
+    <header class="bg-gradient-to-r from-gray-900 to-gray-800 text-white py-16 text-center">
+        <div class="container mx-auto px-4">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4 animate-fade-in">Akshar Enterprise</h1>
+<p class="text-xl md:text-2xl font-semibold mb-6">Laptop & Computer Hardware IT Service</p>
+            <p class="max-w-2xl mx-auto text-lg">Delivering premium laptops, trusted hardware solutions, and expert IT services for your home and business.</p>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-12">
+        <!-- Hero Section -->
+        <section class="relative h-96 rounded-xl overflow-hidden mb-16 shadow-xl animate-zoom-in">
+            <div class="absolute inset-0 bg-black opacity-40"></div>
+            <div class="absolute inset-0 flex items-center justify-center text-center px-4">
+                <h2 class="text-3xl md:text-5xl font-bold text-white drop-shadow-lg">
+                    Premium Laptops • Genuine Hardware • Professional IT Support
+                </h2>
+            </div>
+            <img src="https://static.photos/technology/1200x630/42" alt="Tech background" class="w-full h-full object-cover">
+        </section>
+
+        <!-- Products Section -->
+        <section id="products" class="bg-white rounded-xl shadow-lg p-8 mb-16 animate-fade-up">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">Our Products</h2>
+            <p class="text-lg text-gray-600 mb-8">Explore a wide range of high-performance laptops, reliable computer components, and essential accessories carefully selected to fit every budget and requirement.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Product Card 1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300 hover:-translate-y-2 hover:shadow-xl">
+                    <img src="https://static.photos/technology/640x360/1" alt="Laptop" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-gray-800">Laptops</h3>
+                        <p class="text-gray-600 mb-4">All brands available: Dell, HP, Lenovo, Asus, Acer & more.</p>
+                        <a href="#contact" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-300">Inquire Now</a>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300 hover:-translate-y-2 hover:shadow-xl">
+                    <img src="https://static.photos/technology/640x360/2" alt="Hardware" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-gray-800">Computer Hardware</h3>
+                        <p class="text-gray-600 mb-4">RAM, SSD, HDD, Graphics Cards, Motherboards & more.</p>
+                        <a href="#contact" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-300">Inquire Now</a>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform duration-300 hover:-translate-y-2 hover:shadow-xl">
+                    <img src="https://static.photos/technology/640x360/3" alt="Accessories" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2 text-gray-800">Accessories</h3>
+                        <p class="text-gray-600 mb-4">Keyboards, Mouse, Adapters, Chargers, Cooling Pads.</p>
+                        <a href="#contact" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-300">Inquire Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="bg-white rounded-xl shadow-lg p-8 mb-16 animate-fade-up">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">Our Services</h2>
+            <p class="text-lg text-gray-600 mb-8">We provide fast, reliable, and professional computer services to keep your devices performing at their best.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Complete Laptop Diagnostics & Expert Repair</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Genuine Software Installation & System Optimization</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">High-quality Hardware Upgrades for Maximum Performance</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Professional Network Setup for Home & Office</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Laptop repair & servicing</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Software installation & troubleshooting</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Hardware upgrade & replacement</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Network setup & support</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="bg-white rounded-xl shadow-lg p-8 animate-fade-up">
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">Contact Us</h2>
+            <p class="text-lg text-gray-600 mb-8">Reach out to us for product inquiries, service bookings, bulk orders, or technical support. We're always here to help you with the best solutions.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <div class="flex items-start mb-6">
+                        <i data-feather="map-pin" class="text-blue-600 mr-4 mt-1"></i>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-800 mb-1">Address</h3>
+                            <p class="text-gray-600">C-132 Akshar Vihar Society, Behind Legend Hotel, Tarsali</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start mb-6">
+                        <i data-feather="phone" class="text-blue-600 mr-4 mt-1"></i>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-800 mb-1">Phone</h3>
+                            <p class="text-gray-600">98667865</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start">
+                        <i data-feather="mail" class="text-blue-600 mr-4 mt-1"></i>
+                        <div>
+                            <h3 class="text-xl font-semibold text-gray-800 mb-1">Email</h3>
+                            <p class="text-gray-600">AKSHARENTERPRISE@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <form class="space-y-4">
+                        <div>
+                            <label for="name" class="block text-gray-700 mb-2">Your Name</label>
+                            <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-gray-700 mb-2">Your Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-gray-700 mb-2">Your Message</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500"></textarea>
+                        </div>
+                        <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-6 rounded-lg transition-colors duration-300">Send Message</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="mt-8 text-center">
+                <a href="https://wa.me/98667865" class="inline-flex items-center bg-green-500 hover:bg-green-600 text-white font-medium py-3 px-6 rounded-full transition-colors duration-300">
+                    <i data-feather="message-circle" class="mr-2"></i>
+                    Chat with us on WhatsApp
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <custom-footer></custom-footer>
+
+    <script>
+        feather.replace();
+    </script>
+<script src="https://huggingface.co/deepsite/deepsite-badge.js"></script>
+</body>
+</html>
